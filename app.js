@@ -256,7 +256,8 @@
   const playBtn = $('.video__play');
   playBtn.addEventListener('click', () => {
     const iframe = document.createElement('iframe');
-    iframe.src = `https://www.youtube.com/watch?v=1gpILL69A1I/${playBtn.dataset.id}?autoplay=1&rel=0`;
+    // iframe.src = `https://www.youtube-nocookie.com/embed/${playBtn.dataset.id}?autoplay=1&rel=0`;
+    iframe.src = `https://www.youtube-nocookie.com/embed/${playBtn.dataset.id}?autoplay=1&rel=0`;
     iframe.title = 'Vídeo: um pouco da nossa história';
     iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
     iframe.allowFullscreen = true;
