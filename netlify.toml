@@ -1,0 +1,6 @@
+# Static site (HTML/CSS/JS) — no build step needed.
+# These settings override the old Angular build command and publish
+# directory configured in the Netlify UI.
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "."
